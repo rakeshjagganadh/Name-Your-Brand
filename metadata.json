@@ -1,0 +1,8 @@
+{
+  "name": "Remix Name Your Brand",
+  "description": "An AI-powered branding agency that generates brand names, visual identities, and provides a design canvas for refinement.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
